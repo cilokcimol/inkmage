@@ -1,0 +1,20 @@
+{
+  "name": "inkmage",
+  "private": true,
+  "version": "2.0.0",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.0",
+    "@fontsource/cinzel": "^6.0.0",
+    "@fontsource/cormorant-garamond": "^6.0.1",
+    "esbuild": "0.25.10",
+    "gsap": "3.13.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "prettier": "3.6.2"
+  }
+}

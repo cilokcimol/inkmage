@@ -1,0 +1,86 @@
+[
+  {
+    "address": "0xb4caec896699168f0a5cc82c9ec774597e87a8c8",
+    "block": 64959326,
+    "stamp": 1798457737,
+    "counts": [2025022, 2004963, 1933076, 1344856],
+    "example": true
+  },
+  {
+    "address": "0xa586cbe082ebe3c51b4559a844d8c271079da496",
+    "block": 64959326,
+    "stamp": 1798457737,
+    "counts": [12955, 0, 0, 0],
+    "example": true
+  },
+  {
+    "address": "0x3df8806b8873165a3c9f61c6cc9980b192dcdecd",
+    "block": 64959326,
+    "stamp": 1798457737,
+    "counts": [13186, 13186, 13186, 0],
+    "example": true
+  },
+  {
+    "address": "0xccd56ef8f57cecfe792e77d43a4db176dba5d2b3",
+    "block": 64959326,
+    "stamp": 1798457737,
+    "counts": [360173, 360172, 0, 0],
+    "example": true
+  },
+  {
+    "address": "0xce88b3b84e2dce3dd5b883f84ffa00461b6302e9",
+    "block": 64959326,
+    "stamp": 1798457737,
+    "counts": [156753, 135388, 11333, 0],
+    "example": true
+  },
+  {
+    "address": "0x224e2fdad2f9874619f18838d2b2e1339857d0d2",
+    "block": 64959326,
+    "stamp": 1798457737,
+    "counts": [9, 0, 0, 0],
+    "example": true
+  },
+  {
+    "address": "0x1f55ce1234aa67f28b00c493535a230d8f1d16c7",
+    "block": 64959326,
+    "stamp": 1798457737,
+    "counts": [14744, 4635, 578, 578],
+    "example": true
+  },
+  {
+    "address": "0x6f8345b416150e04d12897b49341d77d107b9655",
+    "block": 64959326,
+    "stamp": 1798457737,
+    "counts": [11527, 0, 0, 0],
+    "example": true
+  },
+  {
+    "address": "0xce7d1575c7ca043bb2145667b8119ee8787f61f6",
+    "block": 64959326,
+    "stamp": 1798457737,
+    "counts": [8108, 8108, 8108, 0],
+    "example": true
+  },
+  {
+    "address": "0x2264d48ad80b5c8084b4cc50a11608e44f83fe63",
+    "block": 64959326,
+    "stamp": 1798457737,
+    "counts": [361020, 361019, 0, 0],
+    "example": true
+  },
+  {
+    "address": "0x0a5dc990a39620dd0f17df2569c8ebcf66b7f3a3",
+    "block": 64959326,
+    "stamp": 1798457737,
+    "counts": [1603, 1035, 402, 0],
+    "example": true
+  },
+  {
+    "address": "0xa2ddb75ec388f80276009b2324c5575c2a333656",
+    "block": 64959326,
+    "stamp": 1798457737,
+    "counts": [31, 0, 0, 0],
+    "example": true
+  }
+]
